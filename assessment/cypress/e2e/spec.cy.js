@@ -1,7 +1,7 @@
 describe("Product Recommendation AI Application", () => {
   beforeEach(() => {
     // Navigate to the app before each test
-    cy.visit("http://localhost:3000");
+    cy.visit("http://localhost:3000/////////");
   });
 
   it("should navigate to the Past Conversations page on button click", () => {
@@ -45,8 +45,8 @@ describe("Product Recommendation AI Application", () => {
     );
     cy.get("button[type='submit']").click();
     cy.contains(
-        "Please select your budget (500 - 1000, 1000 - 1500, 1500 - 2000)"
-      )
+      "Please select your budget (500 - 1000, 1000 - 1500, 1500 - 2000)"
+    )
       .should("exist"); // Default message
   });
 
