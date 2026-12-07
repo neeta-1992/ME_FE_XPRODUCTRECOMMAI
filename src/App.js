@@ -6,7 +6,6 @@ import useChat from './hooks/useChat';
 import ChatPage from './pages/ChatPage';
 import HistoryPage from './pages/HistoryPage';
 import { KEYS, load, save } from './utils/storage';
-
 export default function App() {
   const [mode, setMode] = useState(() => load(KEYS.theme, 'light'));
   const chatState = useChat();
